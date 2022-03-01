@@ -6,6 +6,6 @@ This section of the documentation contains a guide for users who would like to c
 * Start IntelliJ and import the CharmFL project.
 * Make your changes, improvements, or fixes.
 * Create a patch.
-* While debugging or coding use a temp PyCharm ide, you can do that based on this [description](a).
+* While debugging or coding use a temp PyCharm ide, you can do that based on this [description](Try-charmfl-out-without-building-it).
 * Post the patch as an attachment of a new issue with a description of your contribution.
 
